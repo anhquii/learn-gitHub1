@@ -1,4 +1,4 @@
-﻿Console.WriteLine("Hello, World!");
+﻿Console.WriteLine("=== MAY TINH PRO (Nhanh Nhan) ===");
 
 
 
