@@ -1,10 +1,7 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace testGitFork
+﻿namespace testGitFork
 {
-    internal class Class1
+    internal static class MathHelper
     {
+        public static int BinhPhuong(int x) => x * x;
     }
 }
