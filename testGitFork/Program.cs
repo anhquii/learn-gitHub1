@@ -14,3 +14,7 @@ Console.WriteLine($"Ket qua Cong: {a + b}");
 
 
 
+int a = 10, b = 5;
+Console.WriteLine($"Ket qua Tru: {a - b}");
+
+
