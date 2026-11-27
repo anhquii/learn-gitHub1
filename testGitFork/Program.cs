@@ -3,7 +3,7 @@
 
 
 
-Console.WriteLine("=== MAY TINH CONSOLE ===");
+Console.WriteLine("Phien ban: 1.5 (Nhanh Tru)");
 Console.WriteLine("Phien ban: 1.0");
 
 
