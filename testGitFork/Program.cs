@@ -14,7 +14,7 @@ Console.WriteLine($"Ket qua Cong: {a + b}");
 
 
 
-int a = 10, b = 5;
+Console.WriteLine("Phien ban: 2.0 (Main)");
 Console.WriteLine($"Ket qua Tru: {a - b}");
 
 
